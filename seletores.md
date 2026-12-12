@@ -1,4 +1,4 @@
-URL: https://www.mercadolivre.com.br/apple-iphone-14-pro-max-128-gb-preto-espacial-aceitavel-recondicionado/p/MLB2000094568
-nome -> seletor: h1.ui-pdp-title
-preço -> seletor: meta[itemprop="price"] (atributo content)
-disponível? -> texto: botão "Comprar agora" visível
+URL: https://www.terabyteshop.com.br/produto/43748/teclado-mecanico-gamer-redragon-kumara-rgb-switch-brown-abnt2-branco-preto-e-cinza-k552wgl-rgb-pt-brown
+nome -> seletor: h1.tit-prod
+preço -> seletor: #valVista p (texto "R$ 194,48")
+disponível? -> texto: botão "COMPRAR AGORA" visível; esgotado mostra "PRODUTO INDISPONÍVEL"
