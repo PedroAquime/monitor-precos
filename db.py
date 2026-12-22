@@ -29,3 +29,10 @@ def salvar_produto(conexao, produto):
         ),
     )
     conexao.commit()
+
+def ultimo_preco(conexao, url):
+    cursor = conexao.execute(
+        "SELECT preco FROM historico WHERE url = ? ORDER BY id DESC LIMIT 1",
+        (url,),)
+    linha = cursor.fetchone()
+    return linha[0] if linha else None
